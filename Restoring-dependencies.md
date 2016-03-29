@@ -1,0 +1,2 @@
+Once the source code has been downloaded locally, it is necessary to restore the dependencies for the NodeJs tasks, which is achieved by running the _npm install command_ in the root folder of the project template, where the packages.json file resides.
+`npm install`
