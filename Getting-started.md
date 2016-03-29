@@ -1,4 +1,5 @@
 ## Required software
+This paragraph describes the required software to use the React‑template and set up a development environment.
 
 ### NodeJs
 The React‑template utilizes NodeJs and its npm (Node package manager), which is included in installers available for most common operating systems. The npm is required to download the dependencies of the project template. This documentation assumes that the option to add the npm command to the PATH system variable is left active during the installation.
@@ -12,3 +13,8 @@ The React‑template utilizes the Gulp task runner. If not already installed, it
 ## Restoring dependencies
 Once the source code has been downloaded locally, it is necessary to restore the dependencies for the NodeJs tasks, which is achieved by running the _npm install command_ in the root folder of the project template, where the packages.json file resides.
 `npm install`
+
+## Testing the Gulp tasks
+Once the npm install command completes, verify that the Gulp tasks may be run by issuing this terminal command:
+`gulp public-build`
+Which should display a success message: "Finished 'public-build' after x s".
