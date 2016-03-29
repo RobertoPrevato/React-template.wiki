@@ -1,4 +1,4 @@
-* [Getting started.](https://github.com/RobertoPrevato/React-template/wiki/Getting-started)
+## [Getting started.](https://github.com/RobertoPrevato/React-template/wiki/Getting-started)
 
 ## Project template information
 * [Folder structure.](https://github.com/RobertoPrevato/React-template/wiki/Folder-structure)
