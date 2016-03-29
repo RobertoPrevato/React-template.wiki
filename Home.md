@@ -1,6 +1,4 @@
-## Getting started
-* [Required software.](https://github.com/RobertoPrevato/React-template/wiki/Required-software)
-* [Restoring dependencies.](https://github.com/RobertoPrevato/React-template/wiki/Restoring-dependencies)
+* [Getting started.](https://github.com/RobertoPrevato/React-template/wiki/Getting-started)
 
 ## Project template information
 * [Folder structure.](https://github.com/RobertoPrevato/React-template/wiki/Folder-structure)
