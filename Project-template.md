@@ -40,6 +40,7 @@ It is possible to modify the name of the folders or their relative paths; modify
 
 ### Predefined Gulp tasks
 The React-template includes the following Gulp tasks.
+
 | Name          | Description         |
 | ------------- |-------------|
 | public-area   | Runs the clean, copy-static, public-less, public-watch, watch-less tasks. This task is to be used during development. |
