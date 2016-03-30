@@ -30,3 +30,13 @@ In any case, it is recommended to work using a web server, to use a more realist
 The author's recommended way to quickly use a development web server, is to use the Python HttpServer module (requires Python 3 installed):
 * `py 3 -m http.server 44660` (under Windows)
 * `python3 -m http.server 44660` (under Linux)
+
+### Folder structure
+* /cssrc/ Folder containing client side source code and static files (styles, scripts, images)
+* /csbuild/tasks/ Contains the definitions of Gulp tasks (for client side build)
+* /httpdocs/ Folder that contains static files to be served to clients
+* /httpdocs/scripts/ Folder that contains built JavaScript
+* /httpdocs/styles/ Folder that contains CSS files
+* /httpdocs/images/ Folder that contains images
+
+It is possible to modify the name of the folders or their relative paths; modifying the /csbuild/tasks/public.js file and eventually the gulpfile.js file.
