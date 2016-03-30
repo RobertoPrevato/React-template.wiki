@@ -43,10 +43,10 @@ The React-template includes the following Gulp tasks.
 
 | Name          | Description         |
 | ------------- |-------------|
-| public-area   | Runs the clean, copy-static, public-less, public-watch, watch-less tasks. This task is to be used during development. |
-| public-build  | Collects modules starting from the /scripts/areas/public/main.js file, managing require statements using browserify, transpile source JavaScript to EcmaScript2015 and converts React JSX files to real JavaScript, bundle and writes the files to the output directory      |
-| public-watch  | Performs the same operations of the clean and the public-build tasks, also monitoring source code for automatically rebuilds upon change. |
-| public-less   | Compiles the LESS code into CSS, for all the .less files directly contained by the /cssrc/styles/ folder shared style sheet and the style sheet dedicated to the public area of the web application. |
-| copy-static   | Copies static files from the source folder to the output folder. This includes JavaScript libraries that do not require to go through the bundling process. This is intentional, because otherwise the build process becomes slower at each additional library. |
+| public&#8209;area   | Runs the clean, copy-static, public-less, public-watch, watch-less tasks. This task is to be used during development. |
+| public&#8209;build  | Collects modules starting from the /scripts/areas/public/main.js file, managing require statements using browserify, transpile source JavaScript to EcmaScript2015 and converts React JSX files to real JavaScript, bundle and writes the files to the output directory      |
+| public&#8209;watch  | Performs the same operations of the clean and the public-build tasks, also monitoring source code for automatically rebuilds upon change. |
+| public&#8209;less   | Compiles the LESS code into CSS, for all the .less files directly contained by the /cssrc/styles/ folder shared style sheet and the style sheet dedicated to the public area of the web application. |
+| copy&#8209;static   | Copies static files from the source folder to the output folder. This includes JavaScript libraries that do not require to go through the bundling process. This is intentional, because otherwise the build process becomes slower at each additional library. |
 | clean         | Empties the output folder, deleting the files in it. This task is meant to delete files that are eventually removed from the source folder. |
-| watch-less    | Watches the LESS files for changes, automatically building the CSS files upon change: for the shared styles and the public area styles. |
+| watch&#8209;less    | Watches the LESS files for changes, automatically building the CSS files upon change: for the shared styles and the public area styles. |
