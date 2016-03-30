@@ -38,7 +38,7 @@ The author's recommended way to quickly use a development web server, is to use 
 | --------------- |-------------------- |
 | /cssrc/         | Contains client side source code and static files (styles, scripts, images) |
 | /csbuild/tasks/ | Contains the definitions of Gulp tasks (for client side build) |
-| /httpdocs/      | Generated folder that contains static files to be served to clients |
+| /httpdocs/      | Generated folder that contains static files to be served to clients. Files in this folder should not be modified manually. |
 
 It is possible to modify the name of the folders or their relative paths; modifying the /csbuild/tasks/public.js file and eventually the gulpfile.js file.
 
