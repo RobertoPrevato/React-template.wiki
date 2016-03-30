@@ -16,6 +16,5 @@ Once the source code has been downloaded locally, it is necessary to restore the
 
 ## Testing the Gulp tasks
 Once the npm install command completes, verify that the Gulp tasks may be run by issuing this terminal command:
-`gulp public-build`
-Which should display an output like the one of the picture below:
+`gulp public-build`, which should display an output like the one of the picture below:
 [![public-build](http://ugrose.com/content/demos/react-template/images/gulp-build.png)](http://ugrose.com/content/demos/react-template/images/gulp-build.png)
