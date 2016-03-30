@@ -32,9 +32,11 @@ The author's recommended way to quickly use a development web server, is to use 
 * `python3 -m http.server 44660` (under Linux)
 
 ### Folder structure
-* **/cssrc/** Folder containing client side source code and static files (styles, scripts, images)
-* **/csbuild/tasks/** Contains the definitions of Gulp tasks (for client side build)
-* **/httpdocs/** Generated folder that contains static files to be served to clients
+| Folder          | Description         |
+| --------------- |-------------------- |
+| /cssrc/         | Contains client side source code and static files (styles, scripts, images) |
+| /csbuild/tasks/ | Contains the definitions of Gulp tasks (for client side build) |
+| /httpdocs/      | Generated folder that contains static files to be served to clients |
 
 It is possible to modify the name of the folders or their relative paths; modifying the /csbuild/tasks/public.js file and eventually the gulpfile.js file.
 
