@@ -20,7 +20,7 @@ The project template offers an example of client side technology stack, featurin
 A live demo of the React-template application is [available here](http://ugrose.com/content/demos/react-template/index.html).
 
 ### Visiting the demo application
-The code of the React-template demo application is written in such a way to not require a running web server, in order to be visited.
+The code of the React-template demo application does not require a running web server in order to be used.
 It is possible to open and test the demo application by opening the index.html inside the `httpdocs` directly in a browser, like shown in the below picture.
 
 [![Visiting without server](http://ugrose.com/content/demos/react-template/images/test-without-server.png)](http://ugrose.com/content/demos/react-template/images/test-without-server.png)
