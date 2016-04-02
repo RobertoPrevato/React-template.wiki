@@ -1,12 +1,12 @@
 ## Client Side Libraries
 | Name        | Features                           |
 |-------------|------------------------------------|
-| React       | View compositions, One-Way binding |
+| React       | View compositions, client side templating, one-way binding |
 | react-router| Client side routing                |
-| jQuery      | AJAX calls, DOM manipulation       |
+| jQuery      | AJAX helpers, DOM manipulation     |
 | Lodash      | Utility functions                  |
 | I           | Client side localization           |
-| DataEntry   | Forms validation                   | 
+| DataEntry   | Forms validation strategy          | 
 | Bootstrap   | HTML controls                      |
 
 ## Notes
