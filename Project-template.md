@@ -17,17 +17,17 @@ The project template offers an example of client side technology stack, featurin
 * Application wise, declarative and asynchronous forms validation strategy, using [Dataentry](https://github.com/RobertoPrevato/DataEntry)
 
 ## Live demo
-A live demo of the React-template application is [available here](http://ugrose.com/content/demos/react-template/index.html).
+A live demo of the React-template application is [available here](http://robertoprevato.github.io/demos/react-template/index.html).
 
 ### Visiting the demo application
 The code of the React-template demo application does not require a running web server in order to be used.
 It is possible to open and test the demo application by opening the index.html inside the `httpdocs` directly in a browser, like shown in the below picture.
 
-[![Visiting without server](http://ugrose.com/content/demos/react-template/images/test-without-server.png)](http://ugrose.com/content/demos/react-template/images/test-without-server.png)
+[![Visiting without server](http://robertoprevato.github.io/demos/react-template/images/test-without-server.png)](http://robertoprevato.github.io/demos/react-template/images/test-without-server.png)
 
 In any case, it is recommended to work using a web server, to use a more realistic development environment.
 
-[![Visiting using web server](http://ugrose.com/content/demos/react-template/images/test-with-server.png)](http://ugrose.com/content/demos/react-template/images/test-with-server.png)
+[![Visiting using web server](http://robertoprevato.github.io/demos/react-template/images/test-with-server.png)](http://robertoprevato.github.io/demos/react-template/images/test-with-server.png)
 
 The author's recommended way to quickly use a development web server, is to use the Python HttpServer module (requires Python 3 installed):
 * `py -3 -m http.server 44660` (under Windows)
